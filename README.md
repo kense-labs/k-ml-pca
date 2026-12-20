@@ -1,6 +1,6 @@
 # k-ml-pca
 
-K1694 · 主成分分析 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1694 · 主成分分析 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 二维主成分分析（PCA）解析协方差特征分解，输出第一主成分单位向量与方差解释比 ∈ [0.5, 1]。
 
@@ -11,7 +11,7 @@ K1694 · 主成分分析 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ml_pca;`：
 
 ```sh
-k add kense-labs/k-ml-pca --version "^0.1.0"
+k add kense-labs/k-ml-pca --version "^0.1.1"
 k lock
 k audit
 ```
