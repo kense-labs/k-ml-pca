@@ -2,7 +2,7 @@ namespace ml_pca;
 
 import std;
 import math;
-import .internal.core;
+import .internal.ml_pca_core;
 
 struct Pca2D {
     ok:              bool = false,
@@ -39,6 +39,6 @@ fn principal_components(x: const f64[:], y: const f64[:]) -> Pca2D {
         return Pca2D { ok: false, rc: 2, .. };
     }
     var l1 = 0.0; var l2 = 0.0; var vx = 0.0; var vy = 0.0;
-    core::eig2_top(cxx, cxy, cyy, l1, l2, vx, vy);
+    ml_pca_core::eig2_top(cxx, cxy, cyy, l1, l2, vx, vy);
     return Pca2D { ok: true, rc: 0, pc1_x: vx, pc1_y: vy, explained_ratio: l1 / tot };
 }

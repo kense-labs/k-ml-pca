@@ -1,4 +1,4 @@
-namespace core;
+namespace ml_pca_core;
 
 import std;
 import math;
