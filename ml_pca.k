@@ -12,13 +12,13 @@ struct Pca2D {
     explained_ratio: f64  = 0.0,
 }
 
-fn pca_diagnostic(rc: i64) -> const u8[:] {
+inline fn pca_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "need at least 2 paired 2D samples"; }
     return "zero total variance";
 }
 
-fn principal_components(x: const f64[:], y: const f64[:]) -> Pca2D {
+inline fn principal_components(x: const f64[:], y: const f64[:]) -> Pca2D {
     let n = x.len;
     if n < 2 || y.len != n {
         return Pca2D { ok: false, rc: 1, .. };

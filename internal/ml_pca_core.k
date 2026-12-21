@@ -3,7 +3,7 @@ namespace ml_pca_core;
 import std;
 import math;
 
-fn eig2_top(cxx: f64, cxy: f64, cyy: f64, lam1: f64&, lam2: f64&, vx: f64&, vy: f64&) {
+inline fn eig2_top(cxx: f64, cxy: f64, cyy: f64, lam1: f64&, lam2: f64&, vx: f64&, vy: f64&) {
     let tr = cxx + cyy;
     let diff = cxx - cyy;
     let disc = sqrt(diff * diff + 4.0 * cxy * cxy);
